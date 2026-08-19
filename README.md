@@ -37,7 +37,7 @@ NEXT_PUBLIC_DERIV_ENV=production
 NEXT_PUBLIC_DERIV_REFERRAL_LINK=your_referral_link_here
 
 # Optional: Google Drive integration (leave blank to disable).
-GD_CLIENT_ID=
+GD_CLIENT_ID=019e4e44-c6d4-7a4e-916f-046dc6989a61
 GD_APP_ID=
 GD_API_KEY=
 ```
@@ -47,7 +47,7 @@ GD_API_KEY=
 | `NEXT_PUBLIC_DERIV_APP_ID` | Deriv app id issued for your registered app. Drives OAuth login/sign-up and WebSocket connections. Without it, Log in / Sign up stay disabled. |
 | `NEXT_PUBLIC_DERIV_ENV` | `production` for live Deriv endpoints; `preview` (or `staging`) for staging. Read by both the bot's URL resolver and `@deriv/core` for OAuth. |
 | `NEXT_PUBLIC_DERIV_REFERRAL_LINK` | Affiliate referral link — appended as `affiliate_token` / `utm_campaign` on OAuth (optional). |
-| `GD_CLIENT_ID` / `GD_APP_ID` / `GD_API_KEY` | Google Drive integration credentials for saving/loading strategies (optional). |
+| `GD_ /019e4e44-c6d4-7a4e-916f-046dc6989a61 `GD_APP_ID` / `GD_API_KEY` | Google Drive integration credentials for saving/loading strategies (optional). |
 
 > These variables are injected at **build time** via Rsbuild's `source.define`
 > (see `rsbuild.config.ts`), so re-build after changing them.
@@ -58,7 +58,7 @@ The App Builder also writes branding into `brand.config.json`. Relevant `platfor
 
 | Key | Description |
 |---|---|
-| `platform.name` | In-app display name (header, tab title, favicon). Set in App Builder Customise. Overridden by `NEXT_PUBLIC_DERIV_APP_NAME` when that env var is set. |
+| `sannytraders` | In-app display name (header, tab title, favicon). Set in App Builder Customise. Overridden by `NEXT_PUBLIC_DERIV_APP_NAME` when that env var is set. |
 | `platform.show_name` | `true` (default) shows the name next to the logo on desktop; `false` hides it |
 
 Tab title and favicon use `NEXT_PUBLIC_DERIV_APP_NAME` when set, otherwise `platform.name` (with a generic fallback), and are not blanked when `show_name` is false. OAuth/consent registration name is separate and is not written into these fields by App Builder.
@@ -85,7 +85,7 @@ SmartCharts engine assets are copied into `dist/js/smartcharts/` during the buil
 
 ## Google Drive integration (optional)
 
-Saving/loading strategies to Google Drive stays disabled unless `GD_CLIENT_ID`,
+Saving/loading strategies to Google Drive stays disabled unless `GD_019e4e44-c6d4-7a4e-916f-046dc6989a61,
 `GD_APP_ID`, and `GD_API_KEY` are all set. **If it's not set up in your host
 environment yet:**
 
